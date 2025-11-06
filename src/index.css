@@ -1,0 +1,9 @@
+/* Use Tailwind directives so PostCSS doesn't try to import the JS module */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional global base tweaks */
+html, body, #root { height: 100%; }
+/* Keep plain CSS (no @apply) for editor compatibility */
+body { background-color: #f9fafb; color: #111827; }
